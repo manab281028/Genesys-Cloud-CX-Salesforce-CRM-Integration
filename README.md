@@ -12,6 +12,11 @@ The inbound flow reads the caller's ANI, normalizes the phone number, invokes a 
 
 ## Architecture
 
+The diagram below illustrates the Manav Fitness Happiness Center inbound voice experience, including caller ANI normalization, the Genesys Cloud Data Action request to Salesforce CRM, premium-customer evaluation, and the resulting queue or menu routing.
+
+![Manav Fitness Happiness Center – Genesys Cloud CX inbound routing architecture](architecture/manav-fitness-inbound-routing-architecture.webp)
+
+
 ```text
 Caller
   |
