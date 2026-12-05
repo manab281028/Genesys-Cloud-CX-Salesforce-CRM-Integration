@@ -1,0 +1,12 @@
+# Local environment and secrets
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+credentials.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
